@@ -1,0 +1,12 @@
+{
+  "pets": {
+    "Luna": {"kind": "cat", "age": 2, "status": "ready for a home"},
+    "Pepper": {"kind": "dog", "age": 4, "status": "adopted last week"},
+    "Clover": {"kind": "rabbit", "age": 1, "status": "ready for a home"},
+    "Milo": {"kind": "dog", "age": 9, "status": "seeing the vet"}
+  },
+  "hours": {
+    "monday": "10:00 to 17:00", "tuesday": "10:00 to 17:00", "wednesday": "10:00 to 17:00", "thursday": "12:00 to 19:00",
+    "friday": "10:00 to 17:00", "saturday": "9:00 to 15:00", "sunday": "closed"
+  }
+}
