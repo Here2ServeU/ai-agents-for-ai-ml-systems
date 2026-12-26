@@ -1,32 +1,30 @@
-# Lesson 1.1: A Chatbot Talks. An Agent Does.
+# Lesson 1: A Chatbot Talks. An Agent Does.
 
-**Stage 1: From Talking to Doing** · 20 minutes · free and offline, on your own computer
+20 minutes · free and offline, on your own computer
 
 > **Core idea:** Think, act, look, repeat.
 
+**Before you start:** finish [START-HERE.md](../START-HERE.md). Open the course in VS Code, then open its terminal.
+In the terminal, look for `(.venv)` at the start of your prompt. Not there? [Turn on your box](../START-HERE.md#turn-on-your-box).
 **Remember this?** What can go wrong with an LLM's answer? *(It can sound sure and still be wrong.)*
+Every command works on Mac and Windows, typed exactly as written, from the course folder.
 
 ## The story
 
 You ask one friend how to book a table. He tells you how. You ask another. She calls, hears it is full, tries
 the next place, and comes back with a time.
 
-## The three steps
+**Your station:** the first one. You **give it a clear job**, and a time to stop.
 
-| Step | What you do |
-|---|---|
-| **1. Think** | What is the next step? |
-| **2. Act** | Use one tool |
-| **3. Look** | Did it work? Go again or stop |
+```text
+[GIVE IT A JOB] -> label the tools -> keep short notes -> small keys, small budget -> review the week
+```
 
-## New words
+**Three steps today:**
 
-| Word | Plain words |
-|---|---|
-| **Agent** | A model that uses tools in a loop |
-| **Tool** | A job your code can do for it |
-| **Loop** | Think, act, and look again |
-| **Stop rule** | What ends the loop |
+1. **Think:** what is the next step?
+2. **Act:** use one tool
+3. **Look:** did it work? Go again or stop
 
 ## Your 20 minutes
 
@@ -43,9 +41,11 @@ the next place, and comes back with a time.
 
 Not every job needs an agent. Ask two questions: does it have to **do** something? And do you know the steps ahead of time?
 
+**Guess first:** which of the three jobs needs an agent?
+
 <!-- run -->
 ```bash
-python stage-1/lesson-1-1/demo/which_one.py
+python lesson-01-a-chatbot-talks-an-agent-does/demo/which_one.py
 ```
 
 **You should see:**
@@ -64,13 +64,25 @@ agent    <- Find a free table for six tonight, somewhere nearby
 
 An agent costs more, takes longer and is harder to test. **Pick the simplest one that does the job.**
 
+## New words
+
+| Word | Plain words |
+|---|---|
+| **Agent** | A model that uses tools in a loop |
+| **Tool** | A job your code can do for it |
+| **Loop** | Think, act, and look again |
+
+One more, for later in this lesson: **Stop rule**: what ends the loop.
+
 ## 2. The Loop (5 min)
 
 An agent runs one small **loop**: think, act, look. Here it is, booking a table:
 
+**Guess first:** two places are full. What will it do next?
+
 <!-- run -->
 ```bash
-python stage-1/lesson-1-1/demo/loop.py
+python lesson-01-a-chatbot-talks-an-agent-does/demo/loop.py
 ```
 
 **You should see:**
@@ -117,7 +129,7 @@ Both places are full. This agent notices that it's stuck:
 
 <!-- run -->
 ```bash
-python stage-1/lesson-1-1/demo/circles.py
+python lesson-01-a-chatbot-talks-an-agent-does/demo/circles.py
 ```
 
 **You should see:**
@@ -126,7 +138,7 @@ python stage-1/lesson-1-1/demo/circles.py
 stop: stuck after 2 turns. I'll ask a person
 ```
 
-1. Open `stage-1/lesson-1-1/demo/circles.py`. Change `STOP_WHEN_STUCK = True` to `STOP_WHEN_STUCK = False`. Save, and run it.
+1. Open `lesson-01-a-chatbot-talks-an-agent-does/demo/circles.py`. Change `STOP_WHEN_STUCK = True` to `STOP_WHEN_STUCK = False`. Save, and run it.
 
 **You should see:**
 
@@ -143,27 +155,27 @@ It called the same two places six times each. With a real model, you'd pay for e
 Today, **you** are the agent. Look at the five cases:
 
 ```bash
-python stage-1/lesson-1-1/demo/show_cases.py
+python lesson-01-a-chatbot-talks-an-agent-does/demo/show_cases.py
 ```
 
 For each one, pick the best next step. Copy the answer sheet:
 
 | Mac · Linux | Windows (PowerShell) |
 |---|---|
-| `cp stage-1/lesson-1-1/practice/choices.json my-work/` | `Copy-Item stage-1/lesson-1-1/practice/choices.json my-work/` |
+| `cp lesson-01-a-chatbot-talks-an-agent-does/practice/choices.json my-work/` | `Copy-Item lesson-01-a-chatbot-talks-an-agent-does/practice/choices.json my-work/` |
 
 Open `my-work/choices.json`, and put `a`, `b` or `c` inside each pair of quotes. For each one, say why out loud.
 
 ## Checkpoint
 
-| Mac · Linux | Windows, or no `make` |
+| Mac and Windows | Shortcut, if you have `make` |
 |---|---|
-| `make my-check LESSON=1.1` | `python course.py my-check 1.1` |
+| `python course.py my-check 1` | `make my-check LESSON=1` |
 
 **You should see:**
 
 ```text
-Lesson 1.1 - A Chatbot Talks. An Agent Does.
+Lesson 1 - A Chatbot Talks. An Agent Does.
   Score: 3 / 3
 ```
 
@@ -171,11 +183,11 @@ If something is off, it gives you a hint. It never shows the answer.
 
 ## Stuck?
 
-| You see | Do this |
-|---|---|
-| "Answer all five cases" | Keep the quotes, and keep the comma after each line but the last |
-| "Which step moves the task forward?" | A guess isn't a step. Neither is doing the same thing again |
-| "Is it finished, stuck, or over the limit?" | Read the "So far" line once more |
+| You see | What it means | Do this |
+|---|---|---|
+| "Answer all five cases" | The file is unfinished, or it isn't valid JSON | Keep the quotes, and keep the comma after each line but the last |
+| "Which step moves the task forward?" | Your choice doesn't get closer to the goal | A guess isn't a step. Neither is doing the same thing again |
+| "Is it finished, stuck, or over the limit?" | You picked the wrong reason to stop | Read the "So far" line once more |
 
 ## Self-check
 
@@ -197,7 +209,7 @@ Send your friend to find something in the house, one step at a time. After each 
 
 **You know the loop.** Next: hand it a tool.
 
-Go to **[Lesson 1.2: Give It Tools](../../stage-1/lesson-1-2/README.md)**.
+Go to **[Lesson 2: Give It Tools](../lesson-02-give-it-tools/README.md)**.
 
 ---
 

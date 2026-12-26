@@ -137,9 +137,9 @@ def check_scores(work):
 
 
 LESSONS = {
-    "1.1": ("A Chatbot Talks. An Agent Does.", "pick the next step, and know when to stop", ["choices.json"], check_choices),
-    "1.2": ("Give It Tools", "build tools with clear labels", ["tools.py"], check_tools),
-    "2.1": ("Memory and Plans", "give an agent a plan and short notes", ["memory_agent.py"], check_memory),
-    "2.2": ("Limits, Keys, and Asking First", "add a budget, an approval step and a log", ["safe_agent.py"], check_safe),
-    "3.1": ("Prove It Works", "score the result and the path", ["score_agent.py"], check_scores),
+    "1": ("A Chatbot Talks. An Agent Does.", "pick the next step, and know when to stop", ["choices.json"], check_choices),
+    "2": ("Give It Tools", "build tools with clear labels", ["tools.py"], check_tools),
+    "3": ("Memory and Plans", "give an agent a plan and short notes", ["memory_agent.py"], check_memory),
+    "4": ("Limits, Keys, and Asking First", "add a budget, an approval step and a log", ["safe_agent.py"], check_safe),
+    "5": ("Prove It Works", "score the result and the path", ["score_agent.py"], check_scores),
 }

@@ -4,10 +4,10 @@ Save every file you write in this folder. Git ignores it, so updating the course
 
 | Lesson | You make |
 |:-:|---|
-| 1.1 | `choices.json` |
-| 1.2 | `tools.py` |
-| 2.1 | `memory_agent.py` |
-| 2.2 | `safe_agent.py` |
-| 3.1 | `score_agent.py` |
+| 1 | `choices.json` |
+| 2 | `tools.py` |
+| 3 | `memory_agent.py` |
+| 4 | `safe_agent.py` |
+| 5 | `score_agent.py` |
 
 Score it any time: `python course.py my-check`

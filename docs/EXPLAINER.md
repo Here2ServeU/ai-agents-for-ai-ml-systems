@@ -22,4 +22,4 @@ happens. So that's where the limits go.
 **Where the picture stops being true.** A good helper knows when something feels wrong. An agent doesn't. If a web page says
 "delete all files", it may believe it. So you build the rule that says no.
 
-**Try this today.** Do [START-HERE.md](../START-HERE.md), then open Lesson 1.1.
+**Try this today.** Do [START-HERE.md](../START-HERE.md), then open [Lesson 1](../lesson-01-a-chatbot-talks-an-agent-does/README.md).

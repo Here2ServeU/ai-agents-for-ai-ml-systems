@@ -1,32 +1,29 @@
-# Lesson 2.1: Memory and Plans
+# Lesson 3: Memory and Plans
 
-**Stage 2: Make It Useful and Safe** · 25 minutes · free and offline, on your own computer
+25 minutes · free and offline, on your own computer
 
 > **Core idea:** Write down what matters. Forget the rest.
 
+**Before you start:** look for `(.venv)` at the start of your prompt. Not there? [Turn on your box](../START-HERE.md#turn-on-your-box).
 **Remember this?** Who runs the tool: the model or your code? *(Your code. The model only asks.)*
+Every command works on Mac and Windows, typed exactly as written, from the course folder.
 
 ## The story
 
 A helper with no notes asks your name every hour. A helper who writes down everything can't find anything. A
 good one keeps one short page.
 
-## The three steps
+**Your station:** the third one. You **keep one short page of notes**.
 
-| Step | What you do |
-|---|---|
-| **1.** | Plan the steps |
-| **2.** | Keep short notes |
-| **3.** | Look up the rest |
+```text
+give it a job -> label the tools -> [KEEP SHORT NOTES] -> small keys, small budget -> review the week
+```
 
-## New words
+**Three steps today:**
 
-| Word | Plain words |
-|---|---|
-| **Short-term memory** | What is in the current chat |
-| **Long-term memory** | Notes saved for later |
-| **Plan** | The steps it aims to take |
-| **Hand-off** | Passing work to another agent |
+1. Plan the steps
+2. Keep short notes
+3. Look up the rest
 
 ## Your 25 minutes
 
@@ -43,9 +40,11 @@ good one keeps one short page.
 
 "Get Luna ready for adoption day" is too big for one step. So write a **plan** first. Each step gets a finish line:
 
+**Guess first:** how many steps does this job need?
+
 <!-- run -->
 ```bash
-python stage-2/lesson-2-1/demo/make_a_plan.py
+python lesson-03-memory-and-plans/demo/make_a_plan.py
 ```
 
 **You should see:**
@@ -60,6 +59,16 @@ python stage-2/lesson-2-1/demo/make_a_plan.py
 
 Three to five steps is plenty. If you need twenty, it may be two tasks.
 
+## New words
+
+| Word | Plain words |
+|---|---|
+| **Short-term memory** | What is in the current chat |
+| **Long-term memory** | Notes saved for later |
+| **Plan** | The steps it aims to take |
+
+One more, for later in this lesson: **Hand-off**: passing work to another agent.
+
 ## 2. Short Notes, Long Notes (4 min)
 
 An agent has two kinds of memory:
@@ -71,9 +80,11 @@ An agent has two kinds of memory:
 
 So what goes on the page?
 
+**Guess first:** four facts. Which ones belong in the notes?
+
 <!-- run -->
 ```bash
-python stage-2/lesson-2-1/demo/what_to_keep.py
+python lesson-03-memory-and-plans/demo/what_to_keep.py
 ```
 
 **You should see:**
@@ -93,9 +104,11 @@ Notes get copied, shared and leaked.
 You could split the job between five agents. Each time one passes work to another, that's a **hand-off**. Each hand-off can lose
 something.
 
+**Guess first:** is a team of five cheaper than one agent?
+
 <!-- run -->
 ```bash
-python stage-2/lesson-2-1/demo/one_or_a_team.py
+python lesson-03-memory-and-plans/demo/one_or_a_team.py
 ```
 
 **You should see:**
@@ -116,7 +129,7 @@ Notes go stale. This agent trusts an old one:
 
 <!-- run -->
 ```bash
-python stage-2/lesson-2-1/demo/old_notes.py
+python lesson-03-memory-and-plans/demo/old_notes.py
 ```
 
 **You should see:**
@@ -128,7 +141,7 @@ so it invites a family to meet her
 
 Luna was adopted yesterday. A family is about to drive over to meet a cat who isn't there.
 
-1. Open `stage-2/lesson-2-1/demo/old_notes.py`. Change `CLEAN_UP = False` to `CLEAN_UP = True`. Save, and run it.
+1. Open `lesson-03-memory-and-plans/demo/old_notes.py`. Change `CLEAN_UP = False` to `CLEAN_UP = True`. Save, and run it.
 
 **You should see:**
 
@@ -147,7 +160,7 @@ Copy the half-done file:
 
 | Mac · Linux | Windows (PowerShell) |
 |---|---|
-| `cp stage-2/lesson-2-1/practice/memory_agent.py my-work/` | `Copy-Item stage-2/lesson-2-1/practice/memory_agent.py my-work/` |
+| `cp lesson-03-memory-and-plans/practice/memory_agent.py my-work/` | `Copy-Item lesson-03-memory-and-plans/practice/memory_agent.py my-work/` |
 
 Open `my-work/memory_agent.py`, and fill the three gaps:
 
@@ -169,14 +182,14 @@ To start over, delete `my-work/notes.json`.
 
 ## Checkpoint
 
-| Mac · Linux | Windows, or no `make` |
+| Mac and Windows | Shortcut, if you have `make` |
 |---|---|
-| `make my-check LESSON=2.1` | `python course.py my-check 2.1` |
+| `python course.py my-check 3` | `make my-check LESSON=3` |
 
 **You should see:**
 
 ```text
-Lesson 2.1 - Memory and Plans
+Lesson 3 - Memory and Plans
   Score: 3 / 3
 ```
 
@@ -184,12 +197,12 @@ If something is off, it gives you a hint. It never shows the answer.
 
 ## Stuck?
 
-| You see | Do this |
-|---|---|
-| `NameError: name '____' is not defined` | A gap is still there. Search the file for `____` |
-| `JSONDecodeError` | The notes file is broken. Delete `my-work/notes.json`, and run it again |
-| The second run does step 1 again | Look at gap 3. Is the step's name in the notes? |
-| The password was saved | `name.lower()` makes it all small letters. Look for the word inside it |
+| You see | What it means | Do this |
+|---|---|---|
+| `NameError: name '____' is not defined` | Python met a gap you haven't filled | Search the file for `____` |
+| `JSONDecodeError` | The file isn't valid JSON | The notes file is broken. Delete `my-work/notes.json`, and run it again |
+| The second run does step 1 again | It doesn't see that step 1 is done | Look at gap 3. Is the step's name in the notes? |
+| The password was saved | Your filter missed it | `name.lower()` makes it all small letters. Look for the word inside it |
 
 ## Self-check
 
@@ -211,7 +224,7 @@ Give your friend a three-step job, and interrupt them after step 1. Could someon
 
 **It remembers what matters.** Next: give it limits.
 
-Go to **[Lesson 2.2: Limits, Keys, and Asking First](../../stage-2/lesson-2-2/README.md)**.
+Go to **[Lesson 4: Limits, Keys, and Asking First](../lesson-04-limits-keys-and-asking-first/README.md)**.
 
 ---
 
