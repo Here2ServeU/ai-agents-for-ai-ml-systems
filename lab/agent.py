@@ -1,4 +1,4 @@
-"""A small pretend agent to test in Lesson 3.1. Its path changes a little from run to run, like a real one."""
+"""A small pretend agent to test in Lesson 5. Its path changes a little from run to run, like a real one."""
 import json
 import random
 

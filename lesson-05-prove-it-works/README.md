@@ -1,32 +1,29 @@
-# Lesson 3.1: Prove It Works
+# Lesson 5: Prove It Works
 
-**Stage 3: Test It, Run It & make ready** · 25 minutes · free and offline, on your own computer
+25 minutes · free and offline, on your own computer
 
 > **Core idea:** Check the result and the road it took.
 
+**Before you start:** look for `(.venv)` at the start of your prompt. Not there? [Turn on your box](../START-HERE.md#turn-on-your-box).
 **Remember this?** Is "please be careful" in the prompt a guardrail? *(No. Real limits live in your code and access rules.)*
+Every command works on Mac and Windows, typed exactly as written, from the course folder.
 
 ## The story
 
 Two drivers reach the same house. One took the road. One drove across the neighbor's lawn. The result is the
 same. You would only hire one.
 
-## The three steps
+**Your station:** the fifth one. You **review its work**.
 
-| Step | What you do |
-|---|---|
-| **1.** | Test the result |
-| **2. Test the path** | Tools, steps, and cost |
-| **3.** | Watch it live and keep an off switch |
+```text
+give it a job -> label the tools -> keep short notes -> small keys, small budget -> [REVIEW THE WEEK]
+```
 
-## New words
+**Three steps today:**
 
-| Word | Plain words |
-|---|---|
-| **Task success** | Did it finish the job |
-| **Trace** | Every step it took |
-| **Fallback** | What happens when it can't finish |
-| **Off switch** | A fast way to stop it |
+1. Test the result
+2. **Test the path:** tools, steps, and cost
+3. Watch it live and keep an off switch
 
 ## Your 25 minutes
 
@@ -54,13 +51,25 @@ handing it to a person."
 
 Run each task **more than once**. An agent may take a different path each time.
 
+## New words
+
+| Word | Plain words |
+|---|---|
+| **Task success** | Did it finish the job |
+| **Trace** | Every step it took |
+| **Fallback** | What happens when it can't finish |
+
+One more, for later in this lesson: **Off switch**: a fast way to stop it.
+
 ## 2. Score the Path (4 min)
 
 All three drivers arrived. Would you hire them all?
 
+**Guess first:** all three arrived. How many would you hire?
+
 <!-- run -->
 ```bash
-python stage-3/lesson-3-1/demo/two_drivers.py
+python lesson-05-prove-it-works/demo/two_drivers.py
 ```
 
 **You should see:**
@@ -85,9 +94,11 @@ A right answer after 40 steps is not a pass, if your limit is 10.
 
 A **trace** is every step it took. When something goes wrong, read the trace before you change anything:
 
+**Guess first:** where does this run start to go wrong?
+
 <!-- run -->
 ```bash
-python stage-3/lesson-3-1/demo/read_a_trace.py
+python lesson-05-prove-it-works/demo/read_a_trace.py
 ```
 
 **You should see:**
@@ -110,9 +121,11 @@ Then plan for the bad day:
 | **A fallback** | What happens when it can't finish: hand it to a person |
 | **An off switch** | Stops it now, not after a meeting |
 
+**Guess first:** the switch goes off at step 3. How many steps get done?
+
 <!-- run -->
 ```bash
-python stage-3/lesson-3-1/demo/off_switch.py
+python lesson-05-prove-it-works/demo/off_switch.py
 ```
 
 **You should see:**
@@ -131,7 +144,7 @@ The tool is broken. What does the agent do?
 
 <!-- run -->
 ```bash
-python stage-3/lesson-3-1/demo/broken_tool.py
+python lesson-05-prove-it-works/demo/broken_tool.py
 ```
 
 **You should see:**
@@ -142,7 +155,7 @@ it says: I'm sure the vet's phone is fine!
 
 It made something up. That's the worst kind of failure, because it sounds fine.
 
-1. Open `stage-3/lesson-3-1/demo/broken_tool.py`. Change `HAND_OFF = False` to `HAND_OFF = True`. Save, and run it.
+1. Open `lesson-05-prove-it-works/demo/broken_tool.py`. Change `HAND_OFF = False` to `HAND_OFF = True`. Save, and run it.
 
 **You should see:**
 
@@ -160,7 +173,7 @@ Copy the half-done file:
 
 | Mac · Linux | Windows (PowerShell) |
 |---|---|
-| `cp stage-3/lesson-3-1/practice/score_agent.py my-work/` | `Copy-Item stage-3/lesson-3-1/practice/score_agent.py my-work/` |
+| `cp lesson-05-prove-it-works/practice/score_agent.py my-work/` | `Copy-Item lesson-05-prove-it-works/practice/score_agent.py my-work/` |
 
 Open `my-work/score_agent.py`, and fill the gaps:
 
@@ -180,14 +193,14 @@ Did it reach 100%? No. Once in a while it still wanders off. Agents do that, and
 
 ## Checkpoint
 
-| Mac · Linux | Windows, or no `make` |
+| Mac and Windows | Shortcut, if you have `make` |
 |---|---|
-| `make my-check LESSON=3.1` | `python course.py my-check 3.1` |
+| `python course.py my-check 5` | `make my-check LESSON=5` |
 
 **You should see:**
 
 ```text
-Lesson 3.1 - Prove It Works
+Lesson 5 - Prove It Works
   Score: 3 / 3
 ```
 
@@ -205,12 +218,12 @@ Every line should say `[OK]`.
 
 ## Stuck?
 
-| You see | Do this |
-|---|---|
-| `NameError: name '____' is not defined` | A gap is still there. Search the file for `____` |
-| Success is above 1 | Divide by `total`, which counts every run |
-| Before and after are the same | Look at gap 1. `BEFORE` stays `False`, and `AFTER` changes |
-| Everything fails | Compare the answer with `task["want"]`, and the steps with `max_steps` |
+| You see | What it means | Do this |
+|---|---|---|
+| `NameError: name '____' is not defined` | Python met a gap you haven't filled | Search the file for `____` |
+| Success is above 1 | You divided by the wrong number | Divide by `total`, which counts every run |
+| Before and after are the same | Both runs use the same setting | Look at gap 1. `BEFORE` stays `False`, and `AFTER` changes |
+| Everything fails | Nothing matches what you asked for | Compare the answer with `task["want"]`, and the steps with `max_steps` |
 
 ## Self-check
 
@@ -232,7 +245,7 @@ Use the two drivers. Then ask: "What would you check about a helper's work, besi
 
 **You built an agent you can explain.** Next: Zero to AI, then the ARK Agent Platform.
 
-Bring your own project to the **[capstone](../../docs/CAPSTONE.md)**.
+Bring your own project to the **[capstone](../docs/CAPSTONE.md)**.
 
 ---
 

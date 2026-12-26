@@ -1,4 +1,4 @@
-"""Two working tools for Lesson 2.1, and a count of how often each one was used."""
+"""Two working tools for Lesson 3, and a count of how often each one was used."""
 import json
 
 calls = []

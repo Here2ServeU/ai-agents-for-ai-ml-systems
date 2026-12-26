@@ -17,11 +17,11 @@ You don't need to know the topic to help someone learn it. You need to ask good 
 
 | Lesson | Ask |
 |:-:|---|
-| 1.1 | Who do you know that tells you how, and who just gets it done? When do you want each one? |
-| 1.2 | Which label at home is so bad that people grab the wrong thing? |
-| 2.1 | What do you write down so you don't have to ask twice? What would you never write down? |
-| 2.2 | What would you let a new helper do alone on day one? What needs a yes? |
-| 3.1 | Two people finish the same job. How do you decide who did it well? |
+| 1 | Who do you know that tells you how, and who just gets it done? When do you want each one? |
+| 2 | Which label at home is so bad that people grab the wrong thing? |
+| 3 | What do you write down so you don't have to ask twice? What would you never write down? |
+| 4 | What would you let a new helper do alone on day one? What needs a yes? |
+| 5 | Two people finish the same job. How do you decide who did it well? |
 
 ## The membership
 

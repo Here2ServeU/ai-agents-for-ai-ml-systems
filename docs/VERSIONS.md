@@ -8,4 +8,4 @@
 | `actions/setup-python` | v5.6.0, pinned to a commit | Used by the automatic check on GitHub |
 
 **The pretend model** picks tools by matching words. A real model understands more, and it's less predictable. That's why
-Lesson 3.1 runs each task more than once.
+Lesson 5 runs each task more than once.
